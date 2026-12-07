@@ -212,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0096-unique-binary-search-trees](https://github.com/sanskar8840/DSA-Solution/tree/master/0096-unique-binary-search-trees) |
 | [0189-rotate-array](https://github.com/sanskar8840/DSA-Solution/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/sanskar8840/DSA-Solution/tree/master/0231-power-of-two) |
+| [0258-add-digits](https://github.com/sanskar8840/DSA-Solution/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/sanskar8840/DSA-Solution/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/sanskar8840/DSA-Solution/tree/master/0342-power-of-four) |
 | [0396-rotate-function](https://github.com/sanskar8840/DSA-Solution/tree/master/0396-rotate-function) |
@@ -308,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/sanskar8840/DSA-Solution/tree/master/0258-add-digits) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/sanskar8840/DSA-Solution/tree/master/1979-find-greatest-common-divisor-of-array) |
 ## Minimum Spanning Tree
 |  |
@@ -450,6 +452,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/sanskar8840/DSA-Solution/tree/master/0258-add-digits) |
 | [2553-separate-the-digits-in-an-array](https://github.com/sanskar8840/DSA-Solution/tree/master/2553-separate-the-digits-in-an-array) |
 ## Longest Common Subsequence
 |  |
