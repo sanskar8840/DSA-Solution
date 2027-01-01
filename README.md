@@ -226,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/sanskar8840/DSA-Solution/tree/master/0268-missing-number) |
 | [0342-power-of-four](https://github.com/sanskar8840/DSA-Solution/tree/master/0342-power-of-four) |
 | [0396-rotate-function](https://github.com/sanskar8840/DSA-Solution/tree/master/0396-rotate-function) |
+| [0398-random-pick-index](https://github.com/sanskar8840/DSA-Solution/tree/master/0398-random-pick-index) |
 | [0509-fibonacci-number](https://github.com/sanskar8840/DSA-Solution/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sanskar8840/DSA-Solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [0973-k-closest-points-to-origin](https://github.com/sanskar8840/DSA-Solution/tree/master/0973-k-closest-points-to-origin) |
@@ -365,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/sanskar8840/DSA-Solution/tree/master/0268-missing-number) |
 | [0347-top-k-frequent-elements](https://github.com/sanskar8840/DSA-Solution/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/sanskar8840/DSA-Solution/tree/master/0349-intersection-of-two-arrays) |
+| [0398-random-pick-index](https://github.com/sanskar8840/DSA-Solution/tree/master/0398-random-pick-index) |
 | [0424-longest-repeating-character-replacement](https://github.com/sanskar8840/DSA-Solution/tree/master/0424-longest-repeating-character-replacement) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/sanskar8840/DSA-Solution/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/sanskar8840/DSA-Solution/tree/master/0560-subarray-sum-equals-k) |
@@ -519,4 +521,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/sanskar8840/DSA-Solution/tree/master/0169-majority-element) |
+## Reservoir Sampling
+|  |
+| ------- |
+| [0398-random-pick-index](https://github.com/sanskar8840/DSA-Solution/tree/master/0398-random-pick-index) |
+## Randomized
+|  |
+| ------- |
+| [0398-random-pick-index](https://github.com/sanskar8840/DSA-Solution/tree/master/0398-random-pick-index) |
 <!---LeetCode Topics End-->
