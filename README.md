@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/sanskar8840/DSA-Solution/tree/master/0287-find-the-duplicate-number) |
 | [0300-longest-increasing-subsequence](https://github.com/sanskar8840/DSA-Solution/tree/master/0300-longest-increasing-subsequence) |
 | [0349-intersection-of-two-arrays](https://github.com/sanskar8840/DSA-Solution/tree/master/0349-intersection-of-two-arrays) |
+| [0400-nth-digit](https://github.com/sanskar8840/DSA-Solution/tree/master/0400-nth-digit) |
 | [0658-find-k-closest-elements](https://github.com/sanskar8840/DSA-Solution/tree/master/0658-find-k-closest-elements) |
 | [0704-binary-search](https://github.com/sanskar8840/DSA-Solution/tree/master/0704-binary-search) |
 | [0713-subarray-product-less-than-k](https://github.com/sanskar8840/DSA-Solution/tree/master/0713-subarray-product-less-than-k) |
@@ -227,6 +228,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0342-power-of-four](https://github.com/sanskar8840/DSA-Solution/tree/master/0342-power-of-four) |
 | [0396-rotate-function](https://github.com/sanskar8840/DSA-Solution/tree/master/0396-rotate-function) |
 | [0398-random-pick-index](https://github.com/sanskar8840/DSA-Solution/tree/master/0398-random-pick-index) |
+| [0400-nth-digit](https://github.com/sanskar8840/DSA-Solution/tree/master/0400-nth-digit) |
 | [0509-fibonacci-number](https://github.com/sanskar8840/DSA-Solution/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/sanskar8840/DSA-Solution/tree/master/0628-maximum-product-of-three-numbers) |
 | [0973-k-closest-points-to-origin](https://github.com/sanskar8840/DSA-Solution/tree/master/0973-k-closest-points-to-origin) |
